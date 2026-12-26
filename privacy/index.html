@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - Abtrivix</title>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6575207403907064" crossorigin="anonymous"></script>
     <link rel="icon" type="image/png" sizes="192x192" href="../logo.png">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <style>
@@ -81,6 +80,7 @@
             font-size: 1.6rem; color: #fff; margin-top: 44px; padding-bottom: 10px;
             border-bottom: 1px solid var(--edge); position: relative;
         }
+        h2[id] { scroll-margin-top: 90px; }
         h2::after { content: ''; position: absolute; left: 0; bottom: -1px; width: 60px; height: 2px; background: var(--grad); border-radius: 2px; }
         h3 { font-size: 1.25rem; color: #c7d2fe; margin-top: 26px; }
         p, li { color: #CBD5E1; font-size: 1.08rem; }
@@ -126,19 +126,19 @@
     <div class="doc">
       <div class="doc-card">
     <h1>Privacy Policy</h1>
-    <div class="last-updated">Last Updated: August 2026</div>
+    <div class="last-updated">Last Updated: December 27, 2026</div>
 
-    <p>Abtrivix ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy describes how we collect, use, and share information when you play our mobile games and applications (collectively, the "Services").</p>
+    <p>Abtrivix ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy describes how we collect, use, and share information when you play our mobile games and applications or visit our website (collectively, the "Services").</p>
 
-    <p>By playing our games, you agree to the collection and use of information in accordance with this policy.</p>
+    <p>By using our Services, you agree to the collection and use of information in accordance with this policy.</p>
 
     <h2>1. Information We Collect</h2>
 
     <h3>A. Local Storage & Account Data</h3>
-    <p>Our games operate on a <strong>server-less, local-first architecture</strong>. We do not require or collect personal accounts, emails, phone numbers, or passwords.</p>
+    <p>Our games are <strong>local-first</strong>: your progress is saved on your own device. We do not require or collect personal accounts, emails, phone numbers, or passwords.</p>
     <ul>
         <li><strong>Local Profiles & Progress</strong>: Any nickname, game stats, high scores, coin balances, streaks, or game board states are stored locally on your device using secure local storage (<code>SharedPreferences</code>).</li>
-        <li><strong>No Server Account Creation</strong>: This offline progress and local profile data is never collected on our servers, sold, or shared with third parties for user tracking.</li>
+        <li><strong>What Stays on Your Device</strong>: Your offline progress and local profile are not uploaded to us unless you use an online feature described below, such as an online match or a leaderboard. We do not sell this data or share it with third parties to track you.</li>
     </ul>
 
     <h3>B. Peer-to-Peer (P2P) Local Multiplayer</h3>
@@ -152,41 +152,125 @@
     <p>For games that feature real-time online multiplayer match modes:</p>
     <ul>
         <li><strong>Anonymous Session Authentication</strong>: We use anonymous authentication (such as Firebase Anonymous Authentication) that assigns a randomly generated, anonymous session User ID (UID) to your device session. We do not collect or require email addresses, passwords, phone numbers, or social media logins to play online multiplayer.</li>
-        <li><strong>Display Name Visibility</strong>: The only user-customizable information transmitted and visible to opponents during an online match is your chosen local display nickname. This nickname is stored locally on your device and temporarily shared within the match room during live gameplay. Users are solely responsible for the content of their chosen nickname.</li>
-        <li><strong>Ephemeral Match Data</strong>: Live turn coordinates, board states, move validation, and match outcomes are coordinated in real-time using secure cloud infrastructure (such as Firebase Realtime Database). Online match data is <strong>ephemeral and transient</strong> — match rooms and temporary state data are automatically deleted upon match conclusion or player disconnection.</li>
+        <li><strong>Display Name Visibility</strong>: During an online match, opponents can see your chosen display nickname and, in some games, your avatar. The nickname is stored on your device and shared within the match room during live gameplay. If a game has an online leaderboard, your nickname also appears there (see "Online Leaderboards" below). Please do not use your real name or other personal details as a nickname. Users are solely responsible for the content of their chosen nickname.</li>
+        <li><strong>Ephemeral Match Data</strong>: Live turn coordinates, board states, move validation, and match outcomes are coordinated in real-time using secure cloud infrastructure (such as Firebase Realtime Database). Match room data is <strong>ephemeral and transient</strong> — match rooms and temporary state data are automatically deleted upon match conclusion or player disconnection.</li>
+        <li><strong>Online Leaderboards</strong>: Some games have daily or weekly leaderboards. When your result is posted, we store your nickname, score or number of attempts, completion time, random User ID, and, in some games, your favorite team. Other players can see your nickname and result.</li>
         <li><strong>Safe In-Game Interactions & Opponent Muting</strong>: To protect user privacy and cultivate a safe, friendly environment, in-game communication during online matches is limited to preset "Good Sport" emojis and quick-phrases. Open text chat and voice chat are disabled. Additionally, players can mute the opponent at any time during a match to silence spamming emojis and reactions for a distraction-free experience.</li>
     </ul>
 
     <h3>D. Advertising & Third-Party Services</h3>
-    <p>To support our free games and provide essential features, we integrate trusted third-party SDKs provided by Google:</p>
+    <p>We use trusted third-party services to run our games and keep them free:</p>
     <ul>
-        <li><strong>Google AdMob</strong>: AdMob may collect and process device identifiers (such as the Android Advertising ID / AAID) and IP addresses to serve personalized or non-personalized advertisements, track ad performance, and prevent fraud. You can opt out of personalized ads at any time via your device's Google settings.</li>
-        <li><strong>Google Play Billing</strong>: Handles in-app purchases (such as "Remove Ads" or cosmetic packs). All payment transactions are processed securely by Google Play; we never receive or store your financial or credit card information.</li>
-        <li><strong>Third-Party Privacy Policies</strong>: For more information on how Google services process your data, please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy & Terms</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a>.</li>
+        <li><strong>Google AdMob</strong>: Displays the ads in our games. See <a href="#advertising">Section 2</a> and <a href="#att">Section 3</a>.</li>
+        <li><strong>Google Firebase</strong>: Provides online play, usage analytics, crash reports, and push notifications in some games. See <a href="#firebase">Section 4</a>.</li>
+        <li><strong>In-App Purchases</strong>: Where a game offers purchases (such as "Remove Ads" or cosmetic packs), payments are processed by Google Play or the Apple App Store. We never receive or store your financial or credit card information.</li>
+        <li><strong>Full List</strong>: Every third-party service we use, with a link to its privacy policy, is listed in <a href="#third-parties">Section 5</a>.</li>
     </ul>
 
-    <h2>2. Device Permissions We Request</h2>
+    <h2 id="advertising">2. Third-Party Advertising (Google AdMob)</h2>
+    <p>Our free games display advertisements provided by <strong>Google Mobile Ads (AdMob)</strong> on Android and iOS. Depending on the game, you may see:</p>
+    <ul>
+        <li><strong>Banner ads</strong>: Small ads shown on part of the screen.</li>
+        <li><strong>Interstitial ads</strong>: Full-screen ads shown at natural breaks, such as between levels or matches.</li>
+        <li><strong>Rewarded ads</strong>: Optional ads that you choose to watch in return for an in-game benefit, such as skipping a level or unlocking a level pack early.</li>
+    </ul>
+
+    <h3>A. Data Collected for Advertising</h3>
+    <p>Google AdMob and its advertising partners may automatically collect and process:</p>
+    <ul>
+        <li><strong>Device identifiers</strong>: The Google Advertising ID on Android, Apple's Identifier for Advertisers (IDFA) on iOS if you allow tracking (see <a href="#att">Section 3</a>), and other app-specific or developer-specific identifiers.</li>
+        <li><strong>IP address and approximate location</strong>: Your IP address may be used to estimate your general location, such as your country or region.</li>
+        <li><strong>Device information</strong>: Device model, operating system version, and language.</li>
+        <li><strong>Usage and advertising data</strong>: App launches, taps, and the ads you view or interact with.</li>
+        <li><strong>Diagnostics</strong>: Crash logs and performance data generated by the advertising SDK.</li>
+    </ul>
+
+    <h3>B. How This Data Is Used</h3>
+    <p>This data is used to deliver ads, personalize them where permitted, limit how often you see the same ad, measure ad performance, prevent fraud, and diagnose and improve the advertising SDK. Google processes and retains it under its own policies. We do not store your advertising identifier on our own servers.</p>
+    <p>To learn more, please read:</p>
+    <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
+    </ul>
+
+    <h3>C. Your Advertising Choices</h3>
+    <ul>
+        <li><strong>Android</strong>: You can reset or delete your advertising ID, or manage ad personalization, in your device's Google or Privacy settings under "Ads."</li>
+        <li><strong>iOS</strong>: You can allow or refuse tracking at any time, as described in <a href="#att">Section 3</a>.</li>
+        <li><strong>Google account</strong>: You can manage personalized ads from Google at <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">My Ad Center</a>.</li>
+        <li><strong>Consent messages</strong>: Where a game shows you an advertising consent message, for example in the European Economic Area, the United Kingdom, or Switzerland, your ads are served according to the choices you make there.</li>
+        <li><strong>Questions and deletion requests</strong>: Contact us using the details in <a href="#contact">Section 11</a>. For data held by Google, you can also use the controls described in Google's Privacy Policy.</li>
+    </ul>
+
+    <h2 id="att">3. App Tracking Transparency (iOS and iPadOS)</h2>
+    <p>The <strong>IDFA</strong> is an advertising identifier that Apple assigns to your iPhone or iPad. Ad networks can use it to show more relevant ads and to measure ad performance across apps and websites owned by other companies.</p>
+    <p>On iOS and iPadOS 14.5 or later, our games can access the IDFA only with your permission. Before a game accesses it, you will see Apple's <strong>App Tracking Transparency (ATT)</strong> prompt, which asks whether you allow the app to track your activity across other companies' apps and websites.</p>
+    <ul>
+        <li><strong>If you allow tracking</strong>: Google AdMob and its advertising partners may use your IDFA to personalize ads and measure their performance.</li>
+        <li><strong>If you ask the app not to track</strong>: The game and its advertising SDK cannot access your IDFA. You will still see ads, but they may be less relevant to you. AdMob may still process the other data listed in Section 2.</li>
+        <li><strong>No effect on gameplay</strong>: Your choice does not limit any game features, levels, or rewards.</li>
+        <li><strong>Changing your mind</strong>: You can change your choice at any time in <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. If you turn off "Allow Apps to Request to Track," apps cannot show you the prompt or access your IDFA.</li>
+    </ul>
+
+    <h2 id="firebase">4. Google Firebase Services</h2>
+    <p>Some of our games use <strong>Google Firebase</strong>. Which services are used depends on the game:</p>
+    <ul>
+        <li><strong>Firebase Authentication</strong>: Creates a random, anonymous User ID so you can use online features without an account. Google also logs IP addresses for security, and keeps them for a few weeks.</li>
+        <li><strong>Firebase Realtime Database</strong>: Runs online matches and leaderboards. It also stores combined game totals, such as how many levels were completed today. These totals do not contain your name or User ID. Google keeps connection data, such as IP addresses, for a few days.</li>
+        <li><strong>Google Analytics for Firebase</strong>: Helps us understand how our games are played. It collects app events (such as app opens, levels completed, and ads viewed), session information, device model, operating system, language, app version, approximate location (such as country or region), and an app-instance identifier. It may also collect your device's advertising ID where your device settings and permissions allow it. We do not send your nickname to it.</li>
+        <li><strong>Firebase Crashlytics</strong>: Sends us a report if a game crashes, so we can fix it. Reports include technical details of the crash, device model, operating system, app version, and installation identifiers. Google keeps this data for 90 days before it begins deleting it.</li>
+        <li><strong>Firebase Cloud Messaging</strong>: Delivers push notifications, such as news about a new daily puzzle. It uses a device token or installation identifier to reach your device. You can turn notifications off at any time in your device settings.</li>
+    </ul>
+    <p>Google processes this data on our behalf. To learn more, please read <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2 id="third-parties">5. Third-Party Services and Their Privacy Policies</h2>
+    <p>This is the full list of third-party services used in our games and on our website. Not every game uses every service. Each provider handles data under its own privacy policy:</p>
+    <ul>
+        <li><strong>Google AdMob</strong>: Ads in our games. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> | <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data from partner apps</a></li>
+        <li><strong>Google Firebase</strong>: Online play, leaderboards, analytics, crash reports, and push notifications in some games. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a> | <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><strong>Google Play</strong>: Android app distribution and purchases. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> | <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldt=privacynotice" target="_blank" rel="noopener">Google Payments Privacy Notice</a></li>
+        <li><strong>Apple App Store</strong>: iOS app distribution and purchases. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a> | <a href="https://www.apple.com/legal/privacy/data/en/app-store/" target="_blank" rel="noopener">App Store &amp; Privacy</a></li>
+        <li><strong>Unity</strong>: Game engine used in some games, such as Snake Puzzle: Apple Eater. It may process device information and IP address. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Game Player and App User Privacy Policy</a></li>
+        <li><strong>Google Fonts</strong>: Loads fonts in some games and on our website. Google receives your IP address when a font is downloaded. <a href="https://developers.google.com/fonts/faq/privacy" target="_blank" rel="noopener">Google Fonts Privacy FAQ</a> | <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><strong>Google AdSense</strong>: Ads on our website. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> | <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses cookies in advertising</a></li>
+        <li><strong>GitHub Pages</strong>: Hosts our website. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub General Privacy Statement</a></li>
+    </ul>
+    <p>Our games and website may also link to app stores and social media, or let you share a result through another app. Those services only receive data if you choose to open or use them, and their own privacy policies apply.</p>
+
+    <h2 id="website">6. Our Website</h2>
+    <p>When you visit abtrivix.com:</p>
+    <ul>
+        <li><strong>Hosting</strong>: Our website is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes.</li>
+        <li><strong>Advertising and Cookies</strong>: Some pages use Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your previous visits to our website or other websites. Google's advertising cookies allow Google and its partners to do this. This Privacy Policy page does not load ads.</li>
+        <li><strong>Your Choices</strong>: You can turn off personalized ads in <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google My Ad Center</a>, or opt out of some other vendors' personalized advertising cookies at <a href="https://www.aboutads.info/" target="_blank" rel="noopener">aboutads.info</a>. You can also block or delete cookies in your browser settings.</li>
+    </ul>
+
+    <h2>7. Device Permissions We Request</h2>
     <p>To provide gameplay features, our apps may request the following permissions:</p>
     <ul>
         <li><strong>Internet Access (INTERNET, ACCESS_NETWORK_STATE)</strong>: Required for serving advertisements, processing in-app purchases, and synchronizing online multiplayer matches.</li>
         <li><strong>Local Network Access (CHANGE_WIFI_MULTICAST_STATE, ACCESS_WIFI_STATE, ACCESS_FINE_LOCATION)</strong>: Required solely for peer-to-peer device discovery in local Wi-Fi multiplayer modes on supported Android versions.</li>
-        <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: Optional permission used to schedule local gameplay reminders (e.g., daily puzzle reset).</li>
+        <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: Optional permission used to show gameplay reminders and push notifications (e.g., a new daily puzzle).</li>
+        <li><strong>Tracking (App Tracking Transparency, iOS)</strong>: Optional permission that lets a game and its advertising partners access your IDFA. See <a href="#att">Section 3</a>.</li>
     </ul>
 
-    <h2>3. Data Retention & Security</h2>
+    <h2>8. Data Retention & Security</h2>
     <ul>
         <li><strong>Local Storage</strong>: Your offline game progress, unlocked skins, and settings remain on your device and can be cleared at any time through your device's app settings.</li>
-        <li><strong>Ephemeral Online Data</strong>: Transient multiplayer match records stored in the cloud database are purged immediately after game termination.</li>
+        <li><strong>Match Data</strong>: Match rooms stored in the cloud database are temporary and are deleted after the match ends or the players disconnect.</li>
+        <li><strong>Leaderboard Data</strong>: Leaderboard entries can remain in our database after the day or week they belong to, until they are deleted by the game or by us.</li>
+        <li><strong>Analytics and Crash Data</strong>: Google keeps this data for the periods described in <a href="#firebase">Section 4</a> and in our Google Analytics retention settings, which allow a maximum of 14 months for data linked to individual users or events. Combined totals that do not identify you may be kept longer.</li>
+        <li><strong>Deletion Requests</strong>: To ask us to delete your online data, contact us using the details in <a href="#contact">Section 11</a>. Please include the game, your nickname, and the date you played, so we can find the right entry.</li>
         <li><strong>Encryption in Transit</strong>: All communications between the app and backend services use industry-standard HTTPS and WebSocket Secure (WSS) TLS encryption.</li>
     </ul>
 
-    <h2>4. Children's Privacy</h2>
+    <h2>9. Children's Privacy</h2>
     <p>Our games are designed for general audiences. We do not knowingly collect personal identification information from children. If Google AdMob serves ads in our apps, it complies with COPPA (Children's Online Privacy Protection Act) requirements by serving context-appropriate ads where necessary. Our online multiplayer does not feature open chat, voice chat, profile pictures, or location sharing.</p>
 
-    <h2>5. Changes to This Privacy Policy</h2>
+    <h2>10. Changes to This Privacy Policy</h2>
     <p>We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. We encourage you to review this Privacy Policy periodically for any updates.</p>
 
-    <h2>6. Contact Us</h2>
+    <h2 id="contact">11. Contact Us</h2>
     <p>If you have any questions about this Privacy Policy, please contact us:</p>
     <ul>
         <li><strong>Email</strong>: contact@abtrivix.com</li>
